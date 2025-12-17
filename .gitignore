@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dataset files (too large for git)
+datasets/
+testsets/*.jpg
+testsets/*.png
+testsets/*.jpeg
+coco/
+ForensicHub/
+
+# Model weights (too large for git)
+weights/
+*.pth
+*.pt
+*.ckpt
+UniversalFakeDetect/pretrained_weights/*.pth
+
+# Results (generated files - allow committed results)
+# *.csv
+# *.json
+!config_optimized.json
+!requirements.json
+!results/unifake_results_optimized.csv
+!results/unifake_results_optimized.json
+!results/benchmark_results_v4_gpu.csv
+!results/benchmark_results_v4_gpu.json
+!results/threshold_tuning_results.json
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.pdf
+*.synctex.gz

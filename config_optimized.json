@@ -1,0 +1,10 @@
+{
+  "global_threshold": 0.0101,
+  "stage2_threshold": 0.3,
+  "model_info": {
+    "stage1": "UniversalFakeDetect (CLIP ViT-L/14)",
+    "stage2": "GPU-Accelerated Manipulation Localizer",
+    "stage3": "GPU-Accelerated Manipulation Type Analyzer",
+    "optimization": "F1-score optimized threshold + GPU acceleration"
+  }
+}
